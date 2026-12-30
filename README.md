@@ -1,4 +1,15 @@
 # Music Tools (Android app)
+## MusicLyc Library Tool
+
+Initial Android release of **MusicLyc**, a lightweight audio and lyric management utility built for managing local music libraries.
+
+### Features
+* **Batch Renaming:** Rename multiple audio files present at a folder at once using clean, consistent naming patterns by reading metadata, title_artist.ext , i.e Tum_hi_hoarijit_singh.mp3 .
+* **Lyrics Embedding:** Embed `.lrc` or `.txt` lyrics directly into your audio file metadata.
+* **Lyric Offset Tagging:** Add `[offset:]` tags at start or after a line to `.lrc` or `.txt` files to adjust lyric timing without altering original timestamps.
+* **Timestamp Baking (Offset-to-Timestamps):** Permanently apply offset shifts directly to individual lyric timestamps for maximum compatibility across music players that ignore `[offset:]` tags (such as HiBy Music or Opus players). 
+* Note : in oto music player (android) positive offset -> delays lyrics, means lyrics will appear later.
+* **Lyric Speed Resync (Sped-Up / Slowed):** Recalculate and scale LRC timestamps to stay in sync with slowed or sped-up versions of official tracks.
 
 ## Build the APK without a PC (GitHub)
 1. Create a new repository on github.com.
