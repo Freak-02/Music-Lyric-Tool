@@ -1,0 +1,22 @@
+[project]
+name = "music-tools"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["flet==1.2.2", "flet-permission-handler==1.2.2", "mutagen"]
+
+[tool.flet]
+org = "com.musictools"
+product = "Music Tools"
+
+[tool.flet.app]
+path = "src"
+
+# Storage access
+[tool.flet.android.permission]
+"android.permission.READ_EXTERNAL_STORAGE" = true
+"android.permission.WRITE_EXTERNAL_STORAGE" = true
+"android.permission.MANAGE_EXTERNAL_STORAGE" = true
+
+# Needed for Android 10
+[tool.flet.android.manifest_application]
+requestLegacyExternalStorage = "true"
